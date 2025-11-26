@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>LK Mines 2.0 Compatability[Vanilla Gravship Expanded Chapter 1]</name>
+    <author>LeutianKane</author>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <packageId>LeutianKane.Mines2patchVGEChpt1</packageId>
+    <description>Patches that will add resources from Vanilla Gravship Expanded Chapter 1 to mines 2.0 bills if installed. Resources will only show up after appropriate research is unlocked.
+    
+    
+    [H1][B]Credits[/B][/H1]
+    Mines 2.0 for the mod i've patched.
+    Vanilla Gravship Expanded Chapt.1 Mod for the Preview image ive edited.
+    Ludeon for making Rimworld.
+    ChipsGray for the transparent LK Logo used in the Preview image.
+    </description>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>   
+        </li>
+        <li>
+            <packageId>Cain.Mineshaft</packageId>
+            <displayName>Mines 2.0</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2503894706</steamWorkshopUrl>
+            </li>
+           <li>
+            <packageId>vanillaexpanded.gravship</packageId>
+            <displayName>Vanilla Gravship Expanded - Chapter 1</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/3609835606</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+    <li>brrainz.harmony</li>
+    <li>Cain.Mineshaft</li>
+    <li>vanillaexpanded.gravship</li>
+    </loadAfter>
+</ModMetaData>
